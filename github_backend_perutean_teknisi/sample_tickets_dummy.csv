@@ -1,0 +1,13 @@
+no_tiket,id_tiket,titik_distribusi,alamat,latitude,longitude,jarak_depot_km
+1,WO-DEMO-001,ODP-SIM-A01,Simulasi Titik Cicaheum 01 Bandung,-6.905200,107.651400,1.057
+2,WO-DEMO-002,ODP-SIM-A02,Simulasi Titik Antapani 02 Bandung,-6.917800,107.662100,0.890
+3,WO-DEMO-003,ODP-SIM-A03,Simulasi Titik Padasuka 03 Bandung,-6.901900,107.646200,1.660
+4,WO-DEMO-004,ODP-SIM-B01,Simulasi Titik Kiaracondong 04 Bandung,-6.924600,107.647900,1.416
+5,WO-DEMO-005,ODP-SIM-B02,Simulasi Titik Arcamanik 05 Bandung,-6.911500,107.674500,2.171
+6,WO-DEMO-006,ODP-SIM-B03,Simulasi Titik Mandalajati 06 Bandung,-6.894200,107.666800,2.557
+7,WO-DEMO-007,ODP-SIM-C01,Simulasi Titik Ujungberung 07 Bandung,-6.913800,107.691200,3.997
+8,WO-DEMO-008,ODP-SIM-C02,Simulasi Titik Buahbatu 08 Bandung,-6.938400,107.658900,2.747
+9,WO-DEMO-009,ODP-SIM-C03,Simulasi Titik Cicadas 09 Bandung,-6.909100,107.641200,1.618
+10,WO-DEMO-010,ODP-SIM-D01,Simulasi Titik Sukamiskin 10 Bandung,-6.907300,107.678900,2.741
+11,WO-DEMO-011,ODP-SIM-D02,Simulasi Titik Turangga 11 Bandung,-6.934100,107.632400,3.348
+12,WO-DEMO-012,ODP-SIM-D03,Simulasi Titik Cikutra 12 Bandung,-6.896500,107.637800,2.719
